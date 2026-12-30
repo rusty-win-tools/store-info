@@ -36,6 +36,44 @@ what it accesses, where the data goes, and how to manage it.
 | [Rusty Portal](portal.md) | Pair a phone with a PC for scans, drawing and remote controls. |
 | [Rusty Tomorrow](tomorrow.md) | Trigger reminders when devices, folders or networks appear. |
 
+## Microsoft Store editions
+
+| Privacy notice | What the app does |
+| --- | --- |
+| [Rusty Agenda](agenda.md) | Plan tasks around meetings and working hours. |
+| [Rusty Bar](bar.md) | Find open windows and launch pinned apps. |
+| [Rusty Bench](bench.md) | Inspect and transform text and file contents locally. |
+| [Rusty Council](council.md) | Compare written answers and export a review. |
+| [Rusty Crew](crew.md) | Track jobs using notes, task files and local Git worktrees. |
+| [Rusty Cut](cut.md) | Edit videos using timed captions and render a new copy. |
+| [Rusty Dock](dock.md) | Save and restore display, window and audio settings. |
+| [Rusty Evidence](evidence.md) | Search documents and collect quotations with source notes. |
+| [Rusty Forge](forge.md) | Compare build timings from reports and logs. |
+| [Rusty Gesture](gesture.md) | Practice mouse gestures and assign app shortcuts. |
+| [Rusty Hours](hours.md) | Track billable time and prepare invoices. |
+| [Rusty Invoke](invoke.md) | Find and run menu commands in the active app. |
+| [Rusty Keys](keys.md) | Customize typing sounds and effects in a writing pad. |
+| [Rusty Ledger](ledger.md) | Identify recurring charges in imported statements. |
+| [Rusty Link](link.md) | Connect notes, files, web pages and email references. |
+| [Rusty Minutes](minutes.md) | Turn transcripts into meeting notes and follow-up drafts. |
+| [Rusty Network](network.md) | Check connection status and run optional network tests. |
+| [Rusty Outline](outline.md) | Organize ideas, tasks and dependencies in a project outline. |
+| [Rusty Pause](pause.md) | Schedule break reminders around computer use. |
+| [Rusty Privacy](privacy.md) | Review privacy preferences and open Windows Settings. |
+| [Rusty Query](query.md) | Inspect local SQLite databases and review edits before saving. |
+| [Rusty Radio](radio.md) | Play streams and episodes from feeds and playlists. |
+| [Rusty Reader](reader.md) | Review reports from text, files and public feeds. |
+| [Rusty Receipts](receipts.md) | Organize receipts and match purchases to statement entries. |
+| [Rusty Release](release.md) | Inspect and compare app packages and manifests. |
+| [Rusty Route](route.md) | Choose which app or browser profile opens a link or file. |
+| [Rusty Scenes](scenes.md) | Save and schedule wallpapers across monitors. |
+| [Rusty Spec](spec.md) | Measure images and sample colors from screen captures. |
+| [Rusty Tally](tally.md) | Build estimates from typed prices, images and screen selections. |
+| [Rusty Tray](tray.md) | Group and launch utilities from the system tray. |
+| [Rusty Voice](voice.md) | Transcribe speech locally and correct text with custom rules. |
+| [Rusty Writer](writer.md) | Reuse passages across documents and editions. |
+| [Rusty Zones](zones.md) | Find meeting times across cities and time zones. |
+
 ## Support
 
 [Open a support issue](https://github.com/rusty-win-tools/store-info/issues/new)
