@@ -1,0 +1,45 @@
+name: Privacy notices
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  merge_group:
+    types: [checks_requested]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: CI (all checks)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check notice links, titles and support navigation
+        shell: python -I {0}
+        run: |
+          import re
+          from pathlib import Path
+
+          index = Path("README.md").read_text(encoding="utf-8")
+          if "## Support" not in index.splitlines():
+              raise SystemExit("Missing README support section")
+          entries = re.findall(r"\[(Rusty [^\]\n]+)\]\(([^)\n]+\.md)\)", index)
+          targets = [path for _, path in entries]
+          notices = {p.name for p in Path(".").glob("*.md")} - {"README.md"}
+          if not entries or len(targets) != len(set(targets)):
+              raise SystemExit("The notice index is empty or has duplicate links")
+          if set(targets) != notices:
+              raise SystemExit(f"Missing or unlisted notices: {sorted(set(targets) ^ notices)}")
+          for title, path in entries:
+              lines = Path(path).read_text(encoding="utf-8").splitlines()
+              if not lines or lines[0] != f"# {title} privacy policy":
+                  raise SystemExit(f"Incorrect notice heading: {path}")
+              if not any("](README.md#support)" in line for line in lines):
+                  raise SystemExit(f"Missing support link: {path}")
+          print(f"Checked {len(entries)} privacy notices")
